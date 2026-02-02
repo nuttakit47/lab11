@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        generate_for:
+          - lib/models/pokemon.dart
+          - lib/models/pokemon_detail.dart
